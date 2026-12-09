@@ -1,0 +1,6 @@
+ok - abacusai 2.10.23 on herdr herdr 0.9.5: gated launch, pinned model, positional brief readiness, identity, and busy hooks
+ok - abacusai 2.10.23 on herdr herdr 0.9.5: one Escape cancels the turn and the pinned screen read closes the record
+ok - abacusai 2.10.23 on herdr herdr 0.9.5: fm-control exit stops the agent and retires its busy record
+ok - abacusai 2.10.23 on herdr herdr 0.9.5: fm-control relaunch restarts from the brief, and an unobserved finish settles idle
+ok - abacusai 2.10.23 on herdr herdr 0.9.5: an unknown model name refuses the spawn
+ok - abacusai 2.10.23 on herdr herdr 0.9.5: the workspace-trust dialog fails the launch and is never answered
