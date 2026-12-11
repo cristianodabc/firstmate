@@ -1,0 +1,5 @@
+LAUNCHED cwd=/private/tmp/fm-rel-eval-01M9 auto_update=off args=3
+exit=0
+--- record:
+abacusai_version=2.10.23
+executable=/private/tmp/fm-rel-eval-01M9/caller/stubabacus

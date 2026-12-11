@@ -1,0 +1,4 @@
+Write data/note.md -> exit 2 {"hookSpecificOutput":{"hookEventName":"PreToolUse","permissionDecision":"deny"},"systemMessage":"[project-wri
+Write data/dangling.md -> exit 2 {"hookSpecificOutput":{"hookEventName":"PreToolUse","permissionDecision":"deny"},"systemMessage":"[project-wri
+Write data/plain.md -> exit 0 
+Edit relative data/note.md (cwd) -> exit 2
