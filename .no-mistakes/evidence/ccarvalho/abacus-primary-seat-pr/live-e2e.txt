@@ -1,0 +1,30 @@
+# abacusai 2.10.28 (~/.asdf/shims/abacusai)
+ok - abacusai 2.10.28 primary live: the launch prompt runs session start, the digest names the abacusai protocol, and the lock names abacusai
+--- screen ---
+
+──────────────────────────────────────────────────────────────────────────────────────── RouteLLM • /private/var/folders…ry-live.W554tR/home
+❯
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+⚠ unsupervised mode (shift+tab to cycle)
+
+ ◆ 1 task · ↓ to manage
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+not ok - abacusai 2.10.28: a lab watcher was already running before the guard step, so the block cannot be measured
+rc=1

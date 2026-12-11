@@ -1,0 +1,8 @@
+# abacusai 2.10.28 (~/.asdf/shims/abacusai)
+ok - abacusai 2.10.28 primary live: the launch prompt runs session start, the digest names the abacusai protocol, and the lock names abacusai
+ok - abacusai 2.10.28 primary live: the Stop guard blocks an unsupervised turn end and the continuation arms the watcher in the background
+ok - abacusai 2.10.28 primary live: a fired check ends the background arm, abacusai resumes the agent, and it drains, acknowledges, and re-arms
+ok - abacusai 2.10.28 primary live: Write and Edit into projects/ are denied before they run, while a Read there and a Write into data/ run
+ok - abacusai 2.10.28 primary live: -c and --resume both reopen the same session and rerun session start
+# fm-abacusai-primary-live-e2e.test.sh: all assertions passed
+rc=0

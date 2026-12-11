@@ -1,0 +1,40 @@
+== fm-abacusai-primary
+ok - -c and --resume <id> pass through ahead of the settings and the session-start instruction
+ok - an unverified or unreadable version launches with a warning and is recorded
+ok - a task worker, a missing executable, and a linked task worktree are refused before launch
+ok - the Stop hook lets an idle fleet stop, blocks a blind stop once with the Abacus repair line, and ends the continuation
+ok - PreToolUse denies a cd into a project, a backgrounded arm, and a project write, and allows reads and other writes
+ok - the abacusai protocol renders the background arm, both vendor caps, and its own repair line
+ok - under abacusai, harness detection names it and the home lock records the abacusai process
+FM_TEST_COMPLETE
+rc=0
+== fm-project-write-pretool-check
+ok - dot-dot, repeated slashes, symlinks, and a ~/ path cannot slip a write into projects/
+ok - writes outside projects/, a prefix-sharing sibling, Read, and Bash are allowed
+ok - the guarded directory is the active home projects/, from FM_HOME
+ok - only FM_ALLOW_PROJECT_WRITE=1 allows a project write
+ok - a task worker and a linked task worktree stand down; a marked secondmate home is guarded
+ok - empty, malformed, pathless, and jq-less input fails open
+ok - --help prints the contract and an unknown argument exits 2
+FM_TEST_COMPLETE
+rc=0
+== fm-abacusai-harness
+ok - launch readiness requires the positional brief's own hook and a confirmed model
+ok - a silently different model refuses the spawn and closes the pane; an unpinned launch runs on the default
+ok - a gate failure that cannot close its pane keeps the record and warns
+ok - an unverified abacusai version warns and is recorded
+ok - relaunch: fresh generation, doorbell, recorded version, and its own readiness hook
+ok - teardown removes the private settings file
+ok - the workspace-trust dialog fails the launch, is never answered, and closes the pane
+ok - secondmate, non-tmux/herdr backends, and env -i launch homes are refused before launch
+rc=0
+== fm-session-start
+ok - session start: a deferred result the digest outran still reaches the agent as a wake
+ok - session start: a read-only session declares its skipped network checks rather than dropping them
+ok - session start: the tasks-axi compatibility verdict is computed once and reused
+ok - session start: an existing ambiguous Pi process prevents duplicate recovery
+ok - session start: transient tmux unreadability never licenses a relaunch
+ok - session start: the proven bare-shell recovery path remains intact
+ok - session start: a confirmed Herdr husk is closed and relaunched
+ok - status tail is bounded to the configured line count, with the full log path always printed
+rc=124
