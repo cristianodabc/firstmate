@@ -1,0 +1,28 @@
+--- pane (head)
+warning: abacusai 2.10.28 is not the verified primary version 2.10.23; the turn-end, pre-tool, and resume behavior in docs/verification/abacusai-primary.md may differ
+│
+▲  /private/var/folders/dd/s_76104937l235rnmfrzzc640000gn/T/fm-pri.Y4tgJD
+│  29 skills
+│
+│  Skills — instructions only
+│    afk                        Enter the away posture when the captain invokes /afk, says they are going afk, `state/.afk-contract` or `state/.afk` ex…
+│    agent-skill-trigger-index  Load only when auditing or maintaining the complete agent-only skill trigger index.
+│    ahoy                       Recap visible session events and guide the captain through visibly unanswered decisions when the captain explicitly inv…
+│    ask-user-authority         Single owner of ask-user finding policy. Load before deciding any ask-user finding.
+│    away-quiet-supervision     Load whenever /afk or /quiet is invoked, an away or quiet record exists, or a marked away-supervisor message arrives.
+│    +24 more
+│
+│  Only trust folders whose files you wrote or reviewed.
+│
+◆  Trust the files in this folder?
+│  ● Yes, trust this folder
+│  ○ No, exit
+│  ○ See all 29 items
+│  ↑/↓ to navigate • Enter: confirm
+└
+--- state record
+abacusai_version=2.10.28
+executable=/private/var/folders/dd/s_76104937l235rnmfrzzc640000gn/T/fm-call.5UvvOa/rel/abacusai
+--- state files
+.abacusai-primary
+.abacusai-primary-settings.json

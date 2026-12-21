@@ -1,0 +1,10 @@
+1..8
+ok - Write, Edit, MultiEdit, and NotebookEdit into projects/ are denied with exit 2 and a stderr deny object
+ok - dot-dot, repeated slashes, directory and file symlinks, and a ~/ path cannot slip a write into projects/
+ok - writes outside projects/, a prefix-sharing sibling, Read, and Bash are allowed
+ok - the guarded directory is the active home projects/, from FM_HOME
+ok - only FM_ALLOW_PROJECT_WRITE=1 allows a project write
+ok - a task worker and a linked task worktree stand down; a marked secondmate home is guarded
+ok - empty, malformed, pathless, and jq-less input fails open
+ok - --help prints the contract and an unknown argument exits 2
+FM_TEST_COMPLETE

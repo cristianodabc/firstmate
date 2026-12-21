@@ -1,0 +1,5 @@
+reported: file link -> alias/../README.md           exit=2 deny
+file symlink -> ../projects/demo/README.md          exit=2 deny
+dangling link via alias/.. (new file)               exit=2 deny
+control: plain data/real.md (expect allow)          exit=0 
+control: write outside home (expect allow)          exit=0 

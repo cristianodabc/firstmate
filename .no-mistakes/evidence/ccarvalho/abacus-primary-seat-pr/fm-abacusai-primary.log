@@ -1,0 +1,12 @@
+1..10
+ok - the launcher passes captain options, the per-run settings, and the marked prompt, with the launch environment set
+ok - -c and --resume <id> pass through ahead of the settings and the session-start instruction
+ok - a relative FM_ABACUSAI_BIN is resolved against the caller before the launch changes to the checkout root
+ok - the live guard resolves a relative FM_ABACUSAI_BIN before it changes to its lab
+ok - an unverified or unreadable version launches with a warning and is recorded
+ok - a task worker, a missing executable, and a linked task worktree are refused before launch
+ok - the Stop hook lets an idle fleet stop, blocks a blind stop once with the Abacus repair line, and ends the continuation
+ok - PreToolUse denies a cd into a project, a backgrounded arm, and a project write, and allows reads and other writes
+ok - the abacusai protocol renders the background arm, both vendor caps, and its own repair line
+ok - under abacusai, harness detection names it and the home lock records the abacusai process
+FM_TEST_COMPLETE
